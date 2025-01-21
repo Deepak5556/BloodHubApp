@@ -30,10 +30,6 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
   void initState() {
     super.initState();
     _model = createModel(context, () => ChangephotoModel());
-
-    _model.textController ??=
-        TextEditingController(text: currentUserDisplayName);
-    _model.textFieldFocusNode ??= FocusNode();
   }
 
   @override
@@ -49,7 +45,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
       padding: const EdgeInsetsDirectional.fromSTEB(0.0, 60.0, 0.0, 60.0),
       child: Container(
         width: MediaQuery.sizeOf(context).width * 1.0,
-        height: 441.0,
+        height: 376.0,
         decoration: BoxDecoration(
           color: FlutterFlowTheme.of(context).secondaryBackground,
           borderRadius: const BorderRadius.only(
@@ -88,9 +84,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                 padding: const EdgeInsetsDirectional.fromSTEB(
                                     0.0, 4.0, 16.0, 0.0),
                                 child: Text(
-                                  FFLocalizations.of(context).getText(
-                                    'qh2ts0pi' /* Change Photo And Name */,
-                                  ),
+                                  'Change Photo ',
                                   style: FlutterFlowTheme.of(context)
                                       .headlineMedium
                                       .override(
@@ -110,9 +104,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                 padding: const EdgeInsetsDirectional.fromSTEB(
                                     0.0, 8.0, 0.0, 0.0),
                                 child: Text(
-                                  FFLocalizations.of(context).getText(
-                                    '8no6wo7t' /* Upload a new photo below in or... */,
-                                  ),
+                                  'Upload a new photo below in order to change your avatar.',
                                   style: FlutterFlowTheme.of(context)
                                       .labelMedium
                                       .override(
@@ -144,7 +136,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                 snapshot.data!;
 
                             return Form(
-                              key: _model.formKey2,
+                              key: _model.formKey,
                               autovalidateMode: AutovalidateMode.always,
                               child: Padding(
                                 padding: const EdgeInsetsDirectional.fromSTEB(
@@ -216,78 +208,6 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                             );
                           },
                         ),
-                        Form(
-                          key: _model.formKey1,
-                          autovalidateMode: AutovalidateMode.disabled,
-                          child: Padding(
-                            padding: const EdgeInsetsDirectional.fromSTEB(
-                                8.0, 30.0, 8.0, 0.0),
-                            child: AuthUserStreamWidget(
-                              builder: (context) => TextFormField(
-                                controller: _model.textController,
-                                focusNode: _model.textFieldFocusNode,
-                                autofocus: true,
-                                autofillHints: const [AutofillHints.name],
-                                obscureText: false,
-                                decoration: InputDecoration(
-                                  labelText:
-                                      FFLocalizations.of(context).getText(
-                                    'd0439g23' /* edit your name */,
-                                  ),
-                                  labelStyle: FlutterFlowTheme.of(context)
-                                      .labelMedium
-                                      .override(
-                                        fontFamily: 'Readex Pro',
-                                        letterSpacing: 0.0,
-                                      ),
-                                  hintStyle: FlutterFlowTheme.of(context)
-                                      .labelMedium
-                                      .override(
-                                        fontFamily: 'Readex Pro',
-                                        letterSpacing: 0.0,
-                                      ),
-                                  enabledBorder: OutlineInputBorder(
-                                    borderSide: BorderSide(
-                                      color:
-                                          FlutterFlowTheme.of(context).tertiary,
-                                      width: 2.0,
-                                    ),
-                                    borderRadius: BorderRadius.circular(8.0),
-                                  ),
-                                  focusedBorder: OutlineInputBorder(
-                                    borderSide: const BorderSide(
-                                      color: Color(0xFFF0ECEC),
-                                      width: 2.0,
-                                    ),
-                                    borderRadius: BorderRadius.circular(8.0),
-                                  ),
-                                  errorBorder: OutlineInputBorder(
-                                    borderSide: const BorderSide(
-                                      color: Color(0xFFE8E7E7),
-                                      width: 2.0,
-                                    ),
-                                    borderRadius: BorderRadius.circular(8.0),
-                                  ),
-                                  focusedErrorBorder: OutlineInputBorder(
-                                    borderSide: const BorderSide(
-                                      color: Color(0xFFE8E7E7),
-                                      width: 2.0,
-                                    ),
-                                    borderRadius: BorderRadius.circular(8.0),
-                                  ),
-                                ),
-                                style: FlutterFlowTheme.of(context)
-                                    .bodyMedium
-                                    .override(
-                                      fontFamily: 'Readex Pro',
-                                      letterSpacing: 0.0,
-                                    ),
-                                validator: _model.textControllerValidator
-                                    .asValidator(context),
-                              ),
-                            ),
-                          ),
-                        ),
                         Padding(
                           padding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 24.0, 0.0, 44.0),
@@ -300,7 +220,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                   final selectedMedia =
                                       await selectMediaWithSourceBottomSheet(
                                     context: context,
-                                    imageQuality: 4,
+                                    imageQuality: 99,
                                     allowPhoto: true,
                                   );
                                   if (selectedMedia != null &&
@@ -354,14 +274,13 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                     }
                                   }
                                 },
-                                text: FFLocalizations.of(context).getText(
-                                  'ttjnv2if' /* Upload Image */,
-                                ),
+                                text: 'Upload Image',
                                 options: FFButtonOptions(
                                   width: 150.0,
                                   height: 50.0,
                                   padding: const EdgeInsetsDirectional.fromSTEB(
                                       0.0, 0.0, 0.0, 0.0),
+                                  iconAlignment: IconAlignment.end,
                                   iconPadding: const EdgeInsetsDirectional.fromSTEB(
                                       0.0, 0.0, 0.0, 0.0),
                                   color: FlutterFlowTheme.of(context)
@@ -381,13 +300,8 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                               ),
                               FFButtonWidget(
                                 onPressed: () async {
-                                  if (_model.formKey2.currentState == null ||
-                                      !_model.formKey2.currentState!
-                                          .validate()) {
-                                    return;
-                                  }
-                                  if (_model.formKey1.currentState == null ||
-                                      !_model.formKey1.currentState!
+                                  if (_model.formKey.currentState == null ||
+                                      !_model.formKey.currentState!
                                           .validate()) {
                                     return;
                                   }
@@ -395,7 +309,6 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                   await currentUserReference!
                                       .update(createUsersRecordData(
                                     photoUrl: _model.uploadedFileUrl,
-                                    displayName: '',
                                   ));
                                   context.safePop();
                                   await showDialog(
@@ -415,9 +328,7 @@ class _ChangephotoWidgetState extends State<ChangephotoWidget> {
                                     },
                                   );
                                 },
-                                text: FFLocalizations.of(context).getText(
-                                  '8ca2q1lm' /* Save Changes */,
-                                ),
+                                text: 'Save Changes',
                                 options: FFButtonOptions(
                                   width: 150.0,
                                   height: 50.0,

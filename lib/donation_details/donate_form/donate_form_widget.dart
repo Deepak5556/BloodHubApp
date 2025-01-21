@@ -1,5 +1,4 @@
 import '/backend/backend.dart';
-import '/components/age_error_widget.dart';
 import '/flutter_flow/flutter_flow_choice_chips.dart';
 import '/flutter_flow/flutter_flow_drop_down.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
@@ -45,12 +44,6 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
     _model.dateOfBirthTextController ??= TextEditingController();
     _model.dateOfBirthFocusNode ??= FocusNode();
     _model.dateOfBirthFocusNode!.addListener(() => safeSetState(() {}));
-    WidgetsBinding.instance.addPostFrameCallback((_) => safeSetState(() {
-          _model.phonenumberTextController?.text =
-              FFLocalizations.of(context).getText(
-            'uobtx7rx' /* +91  */,
-          );
-        }));
   }
 
   @override
@@ -71,7 +64,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
         appBar: AppBar(
-          backgroundColor: FlutterFlowTheme.of(context).primary,
+          backgroundColor: const Color(0xFFEF1104),
           automaticallyImplyLeading: false,
           title: Padding(
             padding: const EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 0.0),
@@ -80,24 +73,20 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  FFLocalizations.of(context).getText(
-                    'r8dh33xu' /* Donation Form */,
-                  ),
+                  'Donation Form',
                   style: FlutterFlowTheme.of(context).headlineMedium.override(
                         fontFamily: 'Outfit',
-                        color: FlutterFlowTheme.of(context).primaryText,
+                        color: const Color(0xFFF0F5F8),
                         letterSpacing: 0.0,
                       ),
                 ),
                 Padding(
                   padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
                   child: Text(
-                    FFLocalizations.of(context).getText(
-                      'kee17nmt' /* Please fill out the form below... */,
-                    ),
+                    'Please fill out the form below to continue.',
                     style: FlutterFlowTheme.of(context).labelMedium.override(
                           fontFamily: 'Readex Pro',
-                          color: FlutterFlowTheme.of(context).primaryText,
+                          color: const Color(0xFFF6F8FA),
                           letterSpacing: 0.0,
                         ),
                   ),
@@ -118,10 +107,10 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                   onTap: () async {
                     context.safePop();
                   },
-                  child: Icon(
-                    Icons.cancel_sharp,
-                    color: FlutterFlowTheme.of(context).primaryText,
-                    size: 34.0,
+                  child: const Icon(
+                    Icons.cancel_outlined,
+                    color: Color(0xFFF0F3F5),
+                    size: 30.0,
                   ),
                 ),
               ),
@@ -171,9 +160,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           CrossAxisAlignment.start,
                                       children: [
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            '2f4m8hv4' /* Enter Name */,
-                                          ),
+                                          'Enter Name',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -190,11 +177,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               TextCapitalization.words,
                                           obscureText: false,
                                           decoration: InputDecoration(
-                                            labelText:
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                              '7t36q1e3' /* Full name* */,
-                                            ),
+                                            labelText: 'Full name*',
                                             labelStyle:
                                                 FlutterFlowTheme.of(context)
                                                     .headlineMedium
@@ -292,9 +275,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               .asValidator(context),
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'wtzr0cag' /* Blood Group */,
-                                          ),
+                                          'Blood Group',
                                           style: FlutterFlowTheme.of(context)
                                               .bodyMedium
                                               .override(
@@ -342,7 +323,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               onChanged: (val) => safeSetState(
                                                   () => _model.dropDownValue1 =
                                                       val),
-                                              width: 327.0,
+                                              width: 362.0,
                                               height: 56.0,
                                               textStyle: FlutterFlowTheme.of(
                                                       context)
@@ -355,11 +336,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                                     fontSize: 16.0,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'as0tagyn' /* blood group* */,
-                                              ),
+                                              hintText: 'blood group*',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -388,9 +365,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'ojzjggjz' /* Enter Age */,
-                                          ),
+                                          'Enter Age',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -416,11 +391,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           textInputAction: TextInputAction.next,
                                           obscureText: false,
                                           decoration: InputDecoration(
-                                            labelText:
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                              '3i3bmxb0' /* Age* */,
-                                            ),
+                                            labelText: 'Age*',
                                             labelStyle:
                                                 FlutterFlowTheme.of(context)
                                                     .labelLarge
@@ -523,9 +494,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               .asValidator(context),
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            '9g42mjjh' /* Enter Weight */,
-                                          ),
+                                          'Enter Weight',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -553,11 +522,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           textInputAction: TextInputAction.next,
                                           obscureText: false,
                                           decoration: InputDecoration(
-                                            labelText:
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                              'wgvlrusg' /* Weight* */,
-                                            ),
+                                            labelText: 'Weight*',
                                             labelStyle:
                                                 FlutterFlowTheme.of(context)
                                                     .labelLarge
@@ -660,9 +625,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               .asValidator(context),
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'bijkvgi0' /* Enter Phone Number */,
-                                          ),
+                                          'Enter Phone Number',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -670,190 +633,132 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                                 letterSpacing: 0.0,
                                               ),
                                         ),
-                                        Padding(
-                                          padding:
-                                              const EdgeInsetsDirectional.fromSTEB(
-                                                  0.0, 0.0, 7.0, 0.0),
-                                          child: Row(
-                                            mainAxisSize: MainAxisSize.max,
-                                            children: [
-                                              Container(
-                                                width: 279.0,
-                                                height: 41.0,
-                                                decoration: BoxDecoration(
-                                                  color: FlutterFlowTheme.of(
-                                                          context)
-                                                      .secondaryBackground,
-                                                ),
-                                                child: TextFormField(
-                                                  controller: _model
-                                                      .phonenumberTextController,
-                                                  focusNode: _model
-                                                      .phonenumberFocusNode,
-                                                  onFieldSubmitted: (_) async {
-                                                    await DonationformRecord
-                                                        .collection
-                                                        .doc()
-                                                        .set(
-                                                            createDonationformRecordData(
-                                                          phonrNumber: _model
-                                                              .phonenumberTextController
-                                                              .text,
-                                                        ));
-                                                  },
-                                                  autofocus: true,
-                                                  textCapitalization:
-                                                      TextCapitalization.words,
-                                                  textInputAction:
-                                                      TextInputAction.next,
-                                                  obscureText: false,
-                                                  decoration: InputDecoration(
-                                                    labelText:
-                                                        FFLocalizations.of(
-                                                                context)
-                                                            .getText(
-                                                      '8dplxydg' /* phone number* */,
+                                        TextFormField(
+                                          controller:
+                                              _model.phonenumberTextController,
+                                          focusNode:
+                                              _model.phonenumberFocusNode,
+                                          onFieldSubmitted: (_) async {
+                                            await DonationformRecord.collection
+                                                .doc()
+                                                .set(
+                                                    createDonationformRecordData(
+                                                  weight: int.tryParse(_model
+                                                      .phonenumberTextController
+                                                      .text),
+                                                ));
+                                          },
+                                          autofocus: true,
+                                          textCapitalization:
+                                              TextCapitalization.words,
+                                          textInputAction: TextInputAction.next,
+                                          obscureText: false,
+                                          decoration: InputDecoration(
+                                            labelText: 'Phone Number*',
+                                            labelStyle:
+                                                FlutterFlowTheme.of(context)
+                                                    .labelLarge
+                                                    .override(
+                                                      fontFamily: 'Readex Pro',
+                                                      letterSpacing: 0.0,
                                                     ),
-                                                    labelStyle: FlutterFlowTheme
-                                                            .of(context)
-                                                        .labelLarge
-                                                        .override(
-                                                          fontFamily:
-                                                              'Readex Pro',
-                                                          letterSpacing: 0.0,
-                                                        ),
-                                                    hintText:
-                                                        FFLocalizations.of(
-                                                                context)
-                                                            .getText(
-                                                      'vb6shx19' /* +91  */,
+                                            hintStyle:
+                                                FlutterFlowTheme.of(context)
+                                                    .labelMedium
+                                                    .override(
+                                                      fontFamily: 'Readex Pro',
+                                                      letterSpacing: 0.0,
                                                     ),
-                                                    hintStyle: FlutterFlowTheme
-                                                            .of(context)
-                                                        .labelMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Readex Pro',
-                                                          letterSpacing: 0.0,
-                                                        ),
-                                                    errorStyle: FlutterFlowTheme
-                                                            .of(context)
-                                                        .bodyMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Readex Pro',
-                                                          color: FlutterFlowTheme
-                                                                  .of(context)
+                                            errorStyle:
+                                                FlutterFlowTheme.of(context)
+                                                    .bodyMedium
+                                                    .override(
+                                                      fontFamily: 'Readex Pro',
+                                                      color:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
                                                               .error,
-                                                          fontSize: 12.0,
-                                                          letterSpacing: 0.0,
-                                                        ),
-                                                    enabledBorder:
-                                                        OutlineInputBorder(
-                                                      borderSide: BorderSide(
-                                                        color:
-                                                            FlutterFlowTheme.of(
-                                                                    context)
-                                                                .alternate,
-                                                        width: 2.0,
-                                                      ),
-                                                      borderRadius:
-                                                          BorderRadius.circular(
-                                                              12.0),
+                                                      fontSize: 12.0,
+                                                      letterSpacing: 0.0,
                                                     ),
-                                                    focusedBorder:
-                                                        OutlineInputBorder(
-                                                      borderSide: BorderSide(
-                                                        color:
-                                                            FlutterFlowTheme.of(
-                                                                    context)
-                                                                .primary,
-                                                        width: 2.0,
-                                                      ),
-                                                      borderRadius:
-                                                          BorderRadius.circular(
-                                                              12.0),
-                                                    ),
-                                                    errorBorder:
-                                                        OutlineInputBorder(
-                                                      borderSide: BorderSide(
-                                                        color:
-                                                            FlutterFlowTheme.of(
-                                                                    context)
-                                                                .error,
-                                                        width: 2.0,
-                                                      ),
-                                                      borderRadius:
-                                                          BorderRadius.circular(
-                                                              12.0),
-                                                    ),
-                                                    focusedErrorBorder:
-                                                        OutlineInputBorder(
-                                                      borderSide: BorderSide(
-                                                        color:
-                                                            FlutterFlowTheme.of(
-                                                                    context)
-                                                                .error,
-                                                        width: 2.0,
-                                                      ),
-                                                      borderRadius:
-                                                          BorderRadius.circular(
-                                                              12.0),
-                                                    ),
-                                                    filled: true,
-                                                    fillColor: (_model
-                                                                .phonenumberFocusNode
-                                                                ?.hasFocus ??
-                                                            false)
-                                                        ? FlutterFlowTheme.of(
-                                                                context)
-                                                            .accent1
-                                                        : FlutterFlowTheme.of(
-                                                                context)
-                                                            .secondaryBackground,
-                                                    contentPadding:
-                                                        const EdgeInsetsDirectional
-                                                            .fromSTEB(
-                                                                16.0,
-                                                                20.0,
-                                                                16.0,
-                                                                12.0),
-                                                  ),
-                                                  style: FlutterFlowTheme.of(
-                                                          context)
-                                                      .bodyLarge
-                                                      .override(
-                                                        fontFamily:
-                                                            'Readex Pro',
-                                                        letterSpacing: 0.0,
-                                                      ),
-                                                  maxLength: 14,
-                                                  maxLengthEnforcement:
-                                                      MaxLengthEnforcement
-                                                          .enforced,
-                                                  buildCounter: (context,
-                                                          {required currentLength,
-                                                          required isFocused,
-                                                          maxLength}) =>
-                                                      null,
-                                                  keyboardType:
-                                                      TextInputType.number,
-                                                  cursorColor:
-                                                      FlutterFlowTheme.of(
-                                                              context)
-                                                          .primary,
-                                                  validator: _model
-                                                      .phonenumberTextControllerValidator
-                                                      .asValidator(context),
-                                                ),
+                                            enabledBorder: OutlineInputBorder(
+                                              borderSide: BorderSide(
+                                                color:
+                                                    FlutterFlowTheme.of(context)
+                                                        .alternate,
+                                                width: 2.0,
                                               ),
-                                            ],
+                                              borderRadius:
+                                                  BorderRadius.circular(12.0),
+                                            ),
+                                            focusedBorder: OutlineInputBorder(
+                                              borderSide: BorderSide(
+                                                color:
+                                                    FlutterFlowTheme.of(context)
+                                                        .primary,
+                                                width: 2.0,
+                                              ),
+                                              borderRadius:
+                                                  BorderRadius.circular(12.0),
+                                            ),
+                                            errorBorder: OutlineInputBorder(
+                                              borderSide: BorderSide(
+                                                color:
+                                                    FlutterFlowTheme.of(context)
+                                                        .error,
+                                                width: 2.0,
+                                              ),
+                                              borderRadius:
+                                                  BorderRadius.circular(12.0),
+                                            ),
+                                            focusedErrorBorder:
+                                                OutlineInputBorder(
+                                              borderSide: BorderSide(
+                                                color:
+                                                    FlutterFlowTheme.of(context)
+                                                        .error,
+                                                width: 2.0,
+                                              ),
+                                              borderRadius:
+                                                  BorderRadius.circular(12.0),
+                                            ),
+                                            filled: true,
+                                            fillColor: (_model
+                                                        .phonenumberFocusNode
+                                                        ?.hasFocus ??
+                                                    false)
+                                                ? FlutterFlowTheme.of(context)
+                                                    .accent1
+                                                : FlutterFlowTheme.of(context)
+                                                    .secondaryBackground,
+                                            contentPadding:
+                                                const EdgeInsetsDirectional.fromSTEB(
+                                                    16.0, 20.0, 16.0, 12.0),
                                           ),
+                                          style: FlutterFlowTheme.of(context)
+                                              .bodyLarge
+                                              .override(
+                                                fontFamily: 'Readex Pro',
+                                                letterSpacing: 0.0,
+                                              ),
+                                          maxLength: 10,
+                                          maxLengthEnforcement:
+                                              MaxLengthEnforcement.enforced,
+                                          buildCounter: (context,
+                                                  {required currentLength,
+                                                  required isFocused,
+                                                  maxLength}) =>
+                                              null,
+                                          keyboardType: TextInputType.number,
+                                          cursorColor:
+                                              FlutterFlowTheme.of(context)
+                                                  .primary,
+                                          validator: _model
+                                              .phonenumberTextControllerValidator
+                                              .asValidator(context),
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'iij7n3f9' /* Enter Date Of Birth */,
-                                          ),
+                                          'Enter Date Of Birth',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -872,11 +777,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           textInputAction: TextInputAction.next,
                                           obscureText: false,
                                           decoration: InputDecoration(
-                                            labelText:
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                              'zts8zxog' /* dd/mm/yyyy */,
-                                            ),
+                                            labelText: 'dd/mm/yyyy',
                                             labelStyle:
                                                 FlutterFlowTheme.of(context)
                                                     .labelLarge
@@ -975,9 +876,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           ],
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'us4ojxlv' /* Gender */,
-                                          ),
+                                          'Gender',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -986,23 +885,22 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                               ),
                                         ),
                                         FlutterFlowChoiceChips(
-                                          options: [
-                                            ChipData(FFLocalizations.of(context)
-                                                .getText(
-                                              '3t2tpi60' /* Female */,
-                                            )),
-                                            ChipData(FFLocalizations.of(context)
-                                                .getText(
-                                              'lqjabmg2' /* Male */,
-                                            )),
-                                            ChipData(FFLocalizations.of(context)
-                                                .getText(
-                                              'z77j3s9n' /* Other */,
-                                            ))
+                                          options: const [
+                                            ChipData('Female'),
+                                            ChipData('Male'),
+                                            ChipData('Other')
                                           ],
-                                          onChanged: (val) => safeSetState(() =>
-                                              _model.choiceChipsValue =
-                                                  val?.firstOrNull),
+                                          onChanged: (val) async {
+                                            safeSetState(() =>
+                                                _model.choiceChipsValue =
+                                                    val?.firstOrNull);
+                                            await DonationformRecord.collection
+                                                .doc()
+                                                .set(
+                                                    createDonationformRecordData(
+                                                  gender: '',
+                                                ));
+                                          },
                                           selectedChipStyle: ChipStyle(
                                             backgroundColor: const Color(0x64D24139),
                                             textStyle:
@@ -1067,9 +965,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           wrapped: true,
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'b82i1tql' /* Select State */,
-                                          ),
+                                          'Select State',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -1125,11 +1021,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                                         .secondaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'ch1o9rw9' /* Select one... */,
-                                              ),
+                                              hintText: 'Select one...',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -1158,9 +1050,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            '9yzop1yq' /* Select District */,
-                                          ),
+                                          'Select District',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -1223,11 +1113,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                                         .secondaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'nilgu3at' /* Select one... */,
-                                              ),
+                                              hintText: 'Select one...',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -1256,9 +1142,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            '4s6q287r' /* Select City */,
-                                          ),
+                                          'Select City',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -1327,11 +1211,7 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                                         .secondaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'tbhn09yu' /* Select one... */,
-                                              ),
+                                              hintText: 'Select one...',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -1394,90 +1274,118 @@ class _DonateFormWidgetState extends State<DonateFormWidget> {
                                             if (_model.dropDownValue4 == null) {
                                               return;
                                             }
-                                            if (!functions.ageCalculator(
+                                            if (functions.ageEligibility(
                                                 int.tryParse(_model
                                                     .ageTextController
                                                     .text))!) {
-                                              await showModalBottomSheet(
-                                                isScrollControlled: true,
-                                                backgroundColor:
-                                                    Colors.transparent,
-                                                enableDrag: false,
-                                                context: context,
-                                                builder: (context) {
-                                                  return GestureDetector(
-                                                    onTap: () {
-                                                      FocusScope.of(context)
-                                                          .unfocus();
-                                                      FocusManager
-                                                          .instance.primaryFocus
-                                                          ?.unfocus();
-                                                    },
-                                                    child: Padding(
-                                                      padding: MediaQuery
-                                                          .viewInsetsOf(
-                                                              context),
-                                                      child: const AgeErrorWidget(),
+                                              if (functions.weightEligibility(
+                                                  double.tryParse(_model
+                                                      .weightTextController
+                                                      .text))!) {
+                                                await DonationformRecord
+                                                    .collection
+                                                    .doc()
+                                                    .set(
+                                                        createDonationformRecordData(
+                                                      name: _model
+                                                          .fullNameTextController
+                                                          .text,
+                                                      boloodgroup:
+                                                          _model.dropDownValue1,
+                                                      age: int.tryParse(_model
+                                                          .ageTextController
+                                                          .text),
+                                                      phonrNumber: _model
+                                                          .phonenumberTextController
+                                                          .text,
+                                                      dob: _model
+                                                          .dateOfBirthTextController
+                                                          .text,
+                                                      gender: _model
+                                                          .choiceChipsValue,
+                                                      state:
+                                                          _model.dropDownValue2,
+                                                      district:
+                                                          _model.dropDownValue3,
+                                                      city:
+                                                          _model.dropDownValue4,
+                                                    ));
+
+                                                context.pushNamed('Home');
+
+                                                ScaffoldMessenger.of(context)
+                                                    .showSnackBar(
+                                                  SnackBar(
+                                                    content: Text(
+                                                      'Form Successfully Submited',
+                                                      style: TextStyle(
+                                                        color:
+                                                            FlutterFlowTheme.of(
+                                                                    context)
+                                                                .primaryText,
+                                                        fontWeight:
+                                                            FontWeight.w600,
+                                                        fontSize: 16.0,
+                                                      ),
+                                                      textAlign:
+                                                          TextAlign.center,
                                                     ),
-                                                  );
-                                                },
-                                              ).then((value) =>
-                                                  safeSetState(() {}));
-                                            }
-                                            ScaffoldMessenger.of(context)
-                                                .showSnackBar(
-                                              SnackBar(
-                                                content: Text(
-                                                  'Form Successfully Submited',
-                                                  style: TextStyle(
-                                                    color: FlutterFlowTheme.of(
-                                                            context)
-                                                        .primaryText,
-                                                    fontWeight:
-                                                        FontWeight.normal,
-                                                    fontSize: 16.0,
+                                                    duration: const Duration(
+                                                        milliseconds: 1800),
+                                                    backgroundColor:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .secondary,
                                                   ),
-                                                  textAlign: TextAlign.center,
+                                                );
+                                              } else {
+                                                ScaffoldMessenger.of(context)
+                                                    .showSnackBar(
+                                                  SnackBar(
+                                                    content: Text(
+                                                      'You must weigh at least 50 kilograms to donate blood.',
+                                                      style: TextStyle(
+                                                        color:
+                                                            FlutterFlowTheme.of(
+                                                                    context)
+                                                                .primaryText,
+                                                      ),
+                                                    ),
+                                                    duration: const Duration(
+                                                        milliseconds: 4000),
+                                                    backgroundColor:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .secondary,
+                                                  ),
+                                                );
+                                                return;
+                                              }
+                                            } else {
+                                              ScaffoldMessenger.of(context)
+                                                  .showSnackBar(
+                                                SnackBar(
+                                                  content: Text(
+                                                    'Age Invalid',
+                                                    style: TextStyle(
+                                                      color:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .primaryText,
+                                                    ),
+                                                  ),
+                                                  duration: const Duration(
+                                                      milliseconds: 4000),
+                                                  backgroundColor:
+                                                      FlutterFlowTheme.of(
+                                                              context)
+                                                          .secondary,
                                                 ),
-                                                duration: const Duration(
-                                                    milliseconds: 1350),
-                                                backgroundColor:
-                                                    FlutterFlowTheme.of(context)
-                                                        .secondary,
-                                              ),
-                                            );
-
-                                            await DonationformRecord.collection
-                                                .doc()
-                                                .set(
-                                                    createDonationformRecordData(
-                                                  name: _model
-                                                      .fullNameTextController
-                                                      .text,
-                                                  boloodgroup:
-                                                      _model.dropDownValue1,
-                                                  age: int.tryParse(_model
-                                                      .ageTextController.text),
-                                                  phonrNumber: _model
-                                                      .phonenumberTextController
-                                                      .text,
-                                                  dob: _model
-                                                      .dateOfBirthTextController
-                                                      .text,
-                                                  gender:
-                                                      _model.choiceChipsValue,
-                                                  state: _model.dropDownValue2,
-                                                  district:
-                                                      _model.dropDownValue3,
-                                                  city: _model.dropDownValue4,
-                                                ));
-
-                                            context.pushNamed('Home');
+                                              );
+                                              return;
+                                            }
                                           },
-                                          text: FFLocalizations.of(context)
-                                              .getText(
-                                            'sgjbpdxg' /* Submit Form */,
-                                          ),
+                                          text: 'Submit Form',
                                           options: FFButtonOptions(
                                             height: 48.0,
                                             padding:

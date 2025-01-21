@@ -65,6 +65,11 @@ class UsersRecord extends FirestoreRecord {
   DateTime? get dateofbirth => _dateofbirth;
   bool hasDateofbirth() => _dateofbirth != null;
 
+  // "Gender" field.
+  String? _gender;
+  String get gender => _gender ?? '';
+  bool hasGender() => _gender != null;
+
   void _initializeFields() {
     _photoUrl = snapshotData['photo_url'] as String?;
     _email = snapshotData['email'] as String?;
@@ -76,6 +81,7 @@ class UsersRecord extends FirestoreRecord {
     _password = snapshotData['password'] as String?;
     _emailverfication = snapshotData['emailverfication'] as bool?;
     _dateofbirth = snapshotData['dateofbirth'] as DateTime?;
+    _gender = snapshotData['Gender'] as String?;
   }
 
   static CollectionReference get collection =>
@@ -122,6 +128,7 @@ Map<String, dynamic> createUsersRecordData({
   String? password,
   bool? emailverfication,
   DateTime? dateofbirth,
+  String? gender,
 }) {
   final firestoreData = mapToFirestore(
     <String, dynamic>{
@@ -135,6 +142,7 @@ Map<String, dynamic> createUsersRecordData({
       'password': password,
       'emailverfication': emailverfication,
       'dateofbirth': dateofbirth,
+      'Gender': gender,
     }.withoutNulls,
   );
 
@@ -155,7 +163,8 @@ class UsersRecordDocumentEquality implements Equality<UsersRecord> {
         e1?.createdTime == e2?.createdTime &&
         e1?.password == e2?.password &&
         e1?.emailverfication == e2?.emailverfication &&
-        e1?.dateofbirth == e2?.dateofbirth;
+        e1?.dateofbirth == e2?.dateofbirth &&
+        e1?.gender == e2?.gender;
   }
 
   @override
@@ -169,7 +178,8 @@ class UsersRecordDocumentEquality implements Equality<UsersRecord> {
         e?.createdTime,
         e?.password,
         e?.emailverfication,
-        e?.dateofbirth
+        e?.dateofbirth,
+        e?.gender
       ]);
 
   @override

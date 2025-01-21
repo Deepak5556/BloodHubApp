@@ -84,7 +84,7 @@ class _TableWidgetState extends State<TableWidget> {
             key: scaffoldKey,
             backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
             appBar: AppBar(
-              backgroundColor: FlutterFlowTheme.of(context).primary,
+              backgroundColor: const Color(0xFFEF1104),
               automaticallyImplyLeading: false,
               leading: InkWell(
                 splashColor: Colors.transparent,
@@ -94,16 +94,14 @@ class _TableWidgetState extends State<TableWidget> {
                 onTap: () async {
                   context.safePop();
                 },
-                child: Icon(
+                child: const Icon(
                   Icons.arrow_back,
-                  color: FlutterFlowTheme.of(context).primaryText,
+                  color: Color(0xFFE9E1E1),
                   size: 24.0,
                 ),
               ),
               title: Text(
-                FFLocalizations.of(context).getText(
-                  'b2v8k61l' /* List Of Donars */,
-                ),
+                'List Of Donars',
                 style: FlutterFlowTheme.of(context).headlineMedium.override(
                       fontFamily: 'Outfit',
                       color: const Color(0xFFF7ECEC),
@@ -117,96 +115,91 @@ class _TableWidgetState extends State<TableWidget> {
             ),
             body: SafeArea(
               top: true,
-              child: Padding(
-                padding: const EdgeInsets.all(14.0),
-                child: Builder(
-                  builder: (context) {
-                    final listofdonar = tableDonationformRecordList.toList();
+              child: Align(
+                alignment: const AlignmentDirectional(0.0, 0.0),
+                child: Padding(
+                  padding: const EdgeInsets.all(12.0),
+                  child: Builder(
+                    builder: (context) {
+                      final listofdonar = tableDonationformRecordList.toList();
 
-                    return FlutterFlowDataTable<DonationformRecord>(
-                      controller: _model.paginatedDataTableController,
-                      data: listofdonar,
-                      columnsBuilder: (onSortChanged) => [
-                        DataColumn2(
-                          label: DefaultTextStyle.merge(
-                            softWrap: true,
-                            child: Text(
-                              FFLocalizations.of(context).getText(
-                                'js8iofrr' /* Name */,
-                              ),
-                              style: FlutterFlowTheme.of(context)
-                                  .labelLarge
-                                  .override(
-                                    fontFamily: 'Readex Pro',
-                                    color: FlutterFlowTheme.of(context)
-                                        .primaryText,
-                                    letterSpacing: 0.0,
-                                  ),
-                            ),
-                          ),
-                        ),
-                        DataColumn2(
-                          label: DefaultTextStyle.merge(
-                            softWrap: true,
-                            child: Text(
-                              FFLocalizations.of(context).getText(
-                                'jr69c158' /* Phone Number */,
-                              ),
-                              style: FlutterFlowTheme.of(context)
-                                  .labelLarge
-                                  .override(
-                                    fontFamily: 'Readex Pro',
-                                    color: FlutterFlowTheme.of(context)
-                                        .primaryText,
-                                    letterSpacing: 0.0,
-                                  ),
-                            ),
-                          ),
-                        ),
-                        DataColumn2(
-                          label: DefaultTextStyle.merge(
-                            softWrap: true,
-                            child: Align(
-                              alignment: const AlignmentDirectional(0.0, 0.0),
+                      return FlutterFlowDataTable<DonationformRecord>(
+                        controller: _model.paginatedDataTableController,
+                        data: listofdonar,
+                        columnsBuilder: (onSortChanged) => [
+                          DataColumn2(
+                            label: DefaultTextStyle.merge(
+                              softWrap: true,
                               child: Text(
-                                FFLocalizations.of(context).getText(
-                                  '8inoti82' /* Report */,
-                                ),
+                                'Name',
                                 style: FlutterFlowTheme.of(context)
-                                    .bodyMedium
+                                    .labelLarge
                                     .override(
                                       fontFamily: 'Readex Pro',
-                                      fontSize: 16.0,
+                                      color: const Color(0xFFEEEBEB),
                                       letterSpacing: 0.0,
                                     ),
                               ),
                             ),
                           ),
-                          fixedWidth: 70.0,
-                        ),
-                      ],
-                      dataRowBuilder: (listofdonarItem, listofdonarIndex,
-                              selected, onSelectChanged) =>
-                          DataRow(
-                        color: WidgetStateProperty.all(
-                          listofdonarIndex % 2 == 0
-                              ? FlutterFlowTheme.of(context).secondaryBackground
-                              : FlutterFlowTheme.of(context).primaryBackground,
-                        ),
-                        cells: [
-                          Text(
-                            listofdonarItem.name,
-                            style: FlutterFlowTheme.of(context)
-                                .bodyMedium
-                                .override(
-                                  fontFamily: 'Readex Pro',
-                                  letterSpacing: 0.0,
-                                ),
+                          DataColumn2(
+                            label: DefaultTextStyle.merge(
+                              softWrap: true,
+                              child: Text(
+                                'Phone  Number',
+                                style: FlutterFlowTheme.of(context)
+                                    .labelLarge
+                                    .override(
+                                      fontFamily: 'Readex Pro',
+                                      color: const Color(0xFFF3F0F0),
+                                      letterSpacing: 0.0,
+                                    ),
+                              ),
+                            ),
                           ),
-                          Align(
-                            alignment: const AlignmentDirectional(0.0, 0.0),
-                            child: Padding(
-                              padding: const EdgeInsets.all(8.0),
+                          DataColumn2(
+                            label: DefaultTextStyle.merge(
+                              softWrap: true,
+                              child: Align(
+                                alignment: const AlignmentDirectional(0.0, 0.0),
+                                child: Text(
+                                  'Report',
+                                  style: FlutterFlowTheme.of(context)
+                                      .bodyMedium
+                                      .override(
+                                        fontFamily: 'Readex Pro',
+                                        color: const Color(0xFFFAF5F5),
+                                        fontSize: 16.0,
+                                        letterSpacing: 0.0,
+                                      ),
+                                ),
+                              ),
+                            ),
+                            fixedWidth: 70.0,
+                          ),
+                        ],
+                        dataRowBuilder: (listofdonarItem, listofdonarIndex,
+                                selected, onSelectChanged) =>
+                            DataRow(
+                          color: WidgetStateProperty.all(
+                            listofdonarIndex % 2 == 0
+                                ? FlutterFlowTheme.of(context)
+                                    .secondaryBackground
+                                : FlutterFlowTheme.of(context)
+                                    .primaryBackground,
+                          ),
+                          cells: [
+                            Text(
+                              listofdonarItem.name,
+                              style: FlutterFlowTheme.of(context)
+                                  .bodyMedium
+                                  .override(
+                                    fontFamily: 'Readex Pro',
+                                    letterSpacing: 0.0,
+                                  ),
+                            ),
+                            Align(
+                              alignment: const AlignmentDirectional(-1.0, 0.0),
                               child: FFButtonWidget(
                                 onPressed: () async {
                                   await launchUrl(Uri(
@@ -214,11 +207,13 @@ class _TableWidgetState extends State<TableWidget> {
                                     path: listofdonarItem.phonrNumber,
                                   ));
                                 },
-                                text: FFLocalizations.of(context).getText(
-                                  '0rypvoyv' /* Call */,
+                                text: 'Call',
+                                icon: const Icon(
+                                  Icons.call_sharp,
+                                  size: 15.0,
                                 ),
                                 options: FFButtonOptions(
-                                  height: 40.0,
+                                  height: 30.0,
                                   padding: const EdgeInsetsDirectional.fromSTEB(
                                       24.0, 0.0, 24.0, 0.0),
                                   iconPadding: const EdgeInsetsDirectional.fromSTEB(
@@ -236,72 +231,79 @@ class _TableWidgetState extends State<TableWidget> {
                                     color: Colors.transparent,
                                     width: 1.0,
                                   ),
-                                  borderRadius: BorderRadius.circular(8.0),
+                                  borderRadius: const BorderRadius.only(
+                                    bottomLeft: Radius.circular(10.0),
+                                    bottomRight: Radius.circular(10.0),
+                                    topLeft: Radius.circular(10.0),
+                                    topRight: Radius.circular(10.0),
+                                  ),
                                 ),
                               ),
                             ),
-                          ),
-                          Align(
-                            alignment: const AlignmentDirectional(0.0, 0.0),
-                            child: Builder(
-                              builder: (context) => InkWell(
+                            Align(
+                              alignment: const AlignmentDirectional(0.0, 0.0),
+                              child: InkWell(
                                 splashColor: Colors.transparent,
                                 focusColor: Colors.transparent,
                                 hoverColor: Colors.transparent,
                                 highlightColor: Colors.transparent,
                                 onTap: () async {
-                                  await showDialog(
+                                  await showModalBottomSheet(
+                                    isScrollControlled: true,
+                                    backgroundColor: Colors.transparent,
+                                    enableDrag: false,
                                     context: context,
-                                    builder: (dialogContext) {
-                                      return Dialog(
-                                        elevation: 0,
-                                        insetPadding: EdgeInsets.zero,
-                                        backgroundColor: Colors.transparent,
-                                        alignment:
-                                            const AlignmentDirectional(0.0, 0.0)
-                                                .resolve(
-                                                    Directionality.of(context)),
-                                        child: GestureDetector(
-                                          onTap: () {
-                                            FocusScope.of(dialogContext)
-                                                .unfocus();
-                                            FocusManager.instance.primaryFocus
-                                                ?.unfocus();
-                                          },
-                                          child: ReportconformWidget(
-                                            name: listofdonarItem.name,
-                                            phonenum:
-                                                listofdonarItem.phonrNumber,
+                                    builder: (context) {
+                                      return GestureDetector(
+                                        onTap: () {
+                                          FocusScope.of(context).unfocus();
+                                          FocusManager.instance.primaryFocus
+                                              ?.unfocus();
+                                        },
+                                        child: Padding(
+                                          padding:
+                                              MediaQuery.viewInsetsOf(context),
+                                          child: const SizedBox(
+                                            height: 300.0,
+                                            child: ReportconformWidget(
+                                              name: '',
+                                              phonenum: '',
+                                            ),
                                           ),
                                         ),
                                       );
                                     },
-                                  );
+                                  ).then((value) => safeSetState(() {}));
                                 },
                                 child: const Icon(
                                   Icons.report_problem,
-                                  color: Color(0xFFEF5656),
+                                  color: Color(0xFFEA0909),
                                   size: 25.0,
                                 ),
                               ),
                             ),
-                          ),
-                        ].map((c) => DataCell(c)).toList(),
-                      ),
-                      paginated: false,
-                      selectable: false,
-                      headingRowHeight: 56.0,
-                      dataRowHeight: 48.0,
-                      columnSpacing: 20.0,
-                      headingRowColor: FlutterFlowTheme.of(context).primary,
-                      borderRadius: BorderRadius.circular(4.0),
-                      addHorizontalDivider: true,
-                      addTopAndBottomDivider: false,
-                      hideDefaultHorizontalDivider: true,
-                      horizontalDividerThickness: 1.0,
-                      addVerticalDivider: false,
-                    );
-                  },
+                          ].map((c) => DataCell(c)).toList(),
+                        ),
+                        paginated: false,
+                        selectable: false,
+                        headingRowHeight: 56.0,
+                        dataRowHeight: 48.0,
+                        columnSpacing: 20.0,
+                        headingRowColor: FlutterFlowTheme.of(context).primary,
+                        borderRadius: BorderRadius.circular(20.0),
+                        addHorizontalDivider: true,
+                        addTopAndBottomDivider: true,
+                        hideDefaultHorizontalDivider: true,
+                        horizontalDividerColor:
+                            FlutterFlowTheme.of(context).primaryText,
+                        horizontalDividerThickness: 1.0,
+                        addVerticalDivider: true,
+                        verticalDividerColor:
+                            FlutterFlowTheme.of(context).primaryText,
+                        verticalDividerThickness: 1.0,
+                      );
+                    },
+                  ),
                 ),
               ),
             ),

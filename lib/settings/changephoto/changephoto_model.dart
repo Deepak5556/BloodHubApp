@@ -5,12 +5,7 @@ import 'package:flutter/material.dart';
 class ChangephotoModel extends FlutterFlowModel<ChangephotoWidget> {
   ///  State fields for stateful widgets in this component.
 
-  final formKey2 = GlobalKey<FormState>();
-  final formKey1 = GlobalKey<FormState>();
-  // State field(s) for TextField widget.
-  FocusNode? textFieldFocusNode;
-  TextEditingController? textController;
-  String? Function(BuildContext, String?)? textControllerValidator;
+  final formKey = GlobalKey<FormState>();
   bool isDataUploading = false;
   FFUploadedFile uploadedLocalFile =
       FFUploadedFile(bytes: Uint8List.fromList([]));
@@ -20,8 +15,5 @@ class ChangephotoModel extends FlutterFlowModel<ChangephotoWidget> {
   void initState(BuildContext context) {}
 
   @override
-  void dispose() {
-    textFieldFocusNode?.dispose();
-    textController?.dispose();
-  }
+  void dispose() {}
 }

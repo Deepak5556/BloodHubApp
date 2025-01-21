@@ -125,9 +125,7 @@ class _DarkLightSwitchLargeWidgetState extends State<DarkLightSwitchLargeWidget>
                           padding: const EdgeInsetsDirectional.fromSTEB(
                               4.0, 0.0, 0.0, 0.0),
                           child: Text(
-                            FFLocalizations.of(context).getText(
-                              'pvphgge4' /* Light Mode */,
-                            ),
+                            'Light Mode',
                             style: FlutterFlowTheme.of(context)
                                 .bodyMedium
                                 .override(
@@ -188,9 +186,7 @@ class _DarkLightSwitchLargeWidgetState extends State<DarkLightSwitchLargeWidget>
                           padding: const EdgeInsetsDirectional.fromSTEB(
                               4.0, 0.0, 0.0, 0.0),
                           child: Text(
-                            FFLocalizations.of(context).getText(
-                              '4wqv5h69' /* Dark Mode */,
-                            ),
+                            'Dark Mode',
                             style: FlutterFlowTheme.of(context)
                                 .bodyMedium
                                 .override(

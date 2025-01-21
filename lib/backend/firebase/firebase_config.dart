@@ -10,7 +10,8 @@ Future initFirebase() async {
             projectId: "donar-hnr8wa",
             storageBucket: "donar-hnr8wa.appspot.com",
             messagingSenderId: "654550111423",
-            appId: "1:654550111423:web:9e0712f8cab46f87f0220a"));
+            appId: "1:654550111423:web:9e0712f8cab46f87f0220a",
+            measurementId: "G-B5ZZTCSQ99"));
   } else {
     await Firebase.initializeApp();
   }

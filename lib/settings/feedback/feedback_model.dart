@@ -1,10 +1,11 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'otplogin_widget.dart' show OtploginWidget;
+import 'feedback_widget.dart' show FeedbackWidget;
 import 'package:flutter/material.dart';
 
-class OtploginModel extends FlutterFlowModel<OtploginWidget> {
-  ///  State fields for stateful widgets in this page.
+class FeedbackModel extends FlutterFlowModel<FeedbackWidget> {
+  ///  State fields for stateful widgets in this component.
 
+  final formKey = GlobalKey<FormState>();
   // State field(s) for TextField widget.
   FocusNode? textFieldFocusNode;
   TextEditingController? textController;

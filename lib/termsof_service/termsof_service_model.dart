@@ -1,8 +1,8 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'language_copy_widget.dart' show LanguageCopyWidget;
+import 'termsof_service_widget.dart' show TermsofServiceWidget;
 import 'package:flutter/material.dart';
 
-class LanguageCopyModel extends FlutterFlowModel<LanguageCopyWidget> {
+class TermsofServiceModel extends FlutterFlowModel<TermsofServiceWidget> {
   @override
   void initState(BuildContext context) {}
 

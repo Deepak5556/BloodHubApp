@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "654550111423",
+    "firebase_url": "https://donar-hnr8wa-default-rtdb.firebaseio.com",
     "project_id": "donar-hnr8wa",
     "storage_bucket": "donar-hnr8wa.appspot.com"
   },
@@ -14,6 +15,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "654550111423-5shtoa282286peqedp14ga6luo09ngap.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.donar",
+            "certificate_hash": "c02b32f1ac35686bd627facb8eb599b24cf5c425"
+          }
+        },
+        {
           "client_id": "654550111423-9qmmsqkdd9vah201viujs5559f2rgr2g.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
@@ -22,7 +31,7 @@
           }
         },
         {
-          "client_id": "654550111423-c8fhtop94f56vi4dja6cc5ksfuq2l035.apps.googleusercontent.com",
+          "client_id": "654550111423-tn9s5jjabjmon3jhl0lgjmqrtrsu8f2k.apps.googleusercontent.com",
           "client_type": 3
         }
       ],

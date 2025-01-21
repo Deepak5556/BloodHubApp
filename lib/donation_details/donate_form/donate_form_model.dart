@@ -14,9 +14,7 @@ class DonateFormModel extends FlutterFlowModel<DonateFormWidget> {
   String? Function(BuildContext, String?)? fullNameTextControllerValidator;
   String? _fullNameTextControllerValidator(BuildContext context, String? val) {
     if (val == null || val.isEmpty) {
-      return FFLocalizations.of(context).getText(
-        'fqxaalh8' /* Field is required */,
-      );
+      return 'Field is required';
     }
 
     return null;
@@ -31,9 +29,7 @@ class DonateFormModel extends FlutterFlowModel<DonateFormWidget> {
   String? Function(BuildContext, String?)? ageTextControllerValidator;
   String? _ageTextControllerValidator(BuildContext context, String? val) {
     if (val == null || val.isEmpty) {
-      return FFLocalizations.of(context).getText(
-        'anlchw79' /* Field is required */,
-      );
+      return 'Field is required';
     }
 
     return null;
@@ -55,9 +51,7 @@ class DonateFormModel extends FlutterFlowModel<DonateFormWidget> {
   String? _dateOfBirthTextControllerValidator(
       BuildContext context, String? val) {
     if (val == null || val.isEmpty) {
-      return FFLocalizations.of(context).getText(
-        'j4x1yjsi' /* Field is required */,
-      );
+      return 'Field is required';
     }
 
     return null;

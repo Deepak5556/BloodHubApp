@@ -13,6 +13,8 @@ export 'serialization_util.dart';
 
 const kTransitionInfoKey = '__transition_info__';
 
+GlobalKey<NavigatorState> appNavigatorKey = GlobalKey<NavigatorState>();
+
 class AppStateNotifier extends ChangeNotifier {
   AppStateNotifier._();
 
@@ -70,6 +72,7 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       initialLocation: '/',
       debugLogDiagnostics: true,
       refreshListenable: appStateNotifier,
+      navigatorKey: appNavigatorKey,
       errorBuilder: (context, state) =>
           appStateNotifier.loggedIn ? const HomeWidget() : const Onboarding1Widget(),
       routes: [
@@ -125,34 +128,29 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           builder: (context, params) => const DeleteaccountWidget(),
         ),
         FFRoute(
-          name: 'DonateFormCopy',
-          path: '/donateFormCopy',
-          builder: (context, params) => const DonateFormCopyWidget(),
+          name: 'SignUp',
+          path: '/signUp',
+          builder: (context, params) => const SignUpWidget(),
         ),
         FFRoute(
-          name: 'otplogin',
-          path: '/otplogin',
-          builder: (context, params) => const OtploginWidget(),
+          name: 'Login',
+          path: '/login',
+          builder: (context, params) => const LoginWidget(),
         ),
         FFRoute(
-          name: 'OTPverify',
-          path: '/oTPverify',
-          builder: (context, params) => OTPverifyWidget(
-            moblieNumber: params.getParam(
-              'moblieNumber',
-              ParamType.String,
-            ),
-          ),
+          name: 'CustomerSupport',
+          path: '/customerSupport',
+          builder: (context, params) => const CustomerSupportWidget(),
         ),
         FFRoute(
-          name: 'userdetails',
-          path: '/userdetails',
-          builder: (context, params) => const UserdetailsWidget(),
+          name: 'forgotpassword',
+          path: '/forgotpassword',
+          builder: (context, params) => const ForgotpasswordWidget(),
         ),
         FFRoute(
-          name: 'Otppage',
-          path: '/otppage',
-          builder: (context, params) => const OtppageWidget(),
+          name: 'termsofService',
+          path: '/termsofService',
+          builder: (context, params) => const TermsofServiceWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -339,12 +337,9 @@ class FFRoute {
           final child = appStateNotifier.loading
               ? Container(
                   color: Colors.transparent,
-                  child: Center(
-                    child: Image.asset(
-                      'assets/images/Blood_Drop.png',
-                      width: MediaQuery.sizeOf(context).width * 0.5,
-                      fit: BoxFit.cover,
-                    ),
+                  child: Image.asset(
+                    'assets/images/Blood_Drop.png',
+                    fit: BoxFit.contain,
                   ),
                 )
               : page;

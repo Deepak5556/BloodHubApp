@@ -217,15 +217,6 @@ class _Onboarding1WidgetState extends State<Onboarding1Widget>
                                   ),
                                 ),
                             () => ClipRRect(
-                                  borderRadius: BorderRadius.circular(16.0),
-                                  child: Image.asset(
-                                    'assets/images/landingpage_image_5.jpeg',
-                                    width: 120.0,
-                                    height: 180.0,
-                                    fit: BoxFit.cover,
-                                  ),
-                                ),
-                            () => ClipRRect(
                                   borderRadius: const BorderRadius.only(
                                     bottomLeft: Radius.circular(16.0),
                                     bottomRight: Radius.circular(0.0),
@@ -280,6 +271,15 @@ class _Onboarding1WidgetState extends State<Onboarding1Widget>
                                     fit: BoxFit.cover,
                                   ),
                                 ),
+                            () => ClipRRect(
+                                  borderRadius: BorderRadius.circular(16.0),
+                                  child: Image.asset(
+                                    'assets/images/landingpage_image_5.jpeg',
+                                    width: 120.0,
+                                    height: 180.0,
+                                    fit: BoxFit.cover,
+                                  ),
+                                ),
                           ][index]();
                         },
                       ),
@@ -327,9 +327,7 @@ class _Onboarding1WidgetState extends State<Onboarding1Widget>
                                             MainAxisAlignment.center,
                                         children: [
                                           Text(
-                                            FFLocalizations.of(context).getText(
-                                              'btmus93o' /* Welcome to BloodHub */,
-                                            ),
+                                            'Welcome to BloodHub',
                                             textAlign: TextAlign.center,
                                             style: FlutterFlowTheme.of(context)
                                                 .displaySmall
@@ -346,10 +344,7 @@ class _Onboarding1WidgetState extends State<Onboarding1Widget>
                                                 const EdgeInsetsDirectional.fromSTEB(
                                                     0.0, 16.0, 0.0, 0.0),
                                             child: Text(
-                                              FFLocalizations.of(context)
-                                                  .getText(
-                                                '7t5y6r0q' /* Save Lives: Your blood donatio... */,
-                                              ),
+                                              'Save Lives: Your blood donation can save up to three lives.',
                                               textAlign: TextAlign.center,
                                               style:
                                                   FlutterFlowTheme.of(context)
@@ -419,11 +414,9 @@ class _Onboarding1WidgetState extends State<Onboarding1Widget>
                               curve: Curves.ease,
                             );
 
-                            context.goNamed('otplogin');
+                            context.pushNamed('SignUp');
                           },
-                          text: FFLocalizations.of(context).getText(
-                            'nbdlodqm' /* Next */,
-                          ),
+                          text: 'Next',
                           options: FFButtonOptions(
                             width: double.infinity,
                             height: 60.0,

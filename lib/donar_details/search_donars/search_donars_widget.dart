@@ -44,17 +44,17 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: FlutterFlowTheme.of(context).secondaryBackground,
+        backgroundColor: const Color(0xFF14181B),
         appBar: AppBar(
-          backgroundColor: FlutterFlowTheme.of(context).primary,
+          backgroundColor: const Color(0xFFEF1104),
           automaticallyImplyLeading: false,
           leading: FlutterFlowIconButton(
             borderRadius: 30.0,
             borderWidth: 1.0,
             buttonSize: 60.0,
-            icon: Icon(
+            icon: const Icon(
               Icons.arrow_back_rounded,
-              color: FlutterFlowTheme.of(context).primaryText,
+              color: Color(0xFFE8DFDF),
               size: 30.0,
             ),
             onPressed: () async {
@@ -64,12 +64,10 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
           title: Align(
             alignment: const AlignmentDirectional(-1.0, -1.0),
             child: Text(
-              FFLocalizations.of(context).getText(
-                'tzesd6bn' /* Scarch donars */,
-              ),
+              'Scarch donars',
               style: FlutterFlowTheme.of(context).bodyMedium.override(
                     fontFamily: 'Readex Pro',
-                    color: FlutterFlowTheme.of(context).primaryText,
+                    color: const Color(0xFFEAE4E4),
                     fontSize: 24.0,
                     letterSpacing: 0.0,
                   ),
@@ -120,9 +118,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                           CrossAxisAlignment.start,
                                       children: [
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'wqdvnbnm' /* Blood Group */,
-                                          ),
+                                          'Blood Group',
                                           style: FlutterFlowTheme.of(context)
                                               .bodyMedium
                                               .override(
@@ -170,7 +166,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                               onChanged: (val) => safeSetState(
                                                   () => _model.dropDownValue1 =
                                                       val),
-                                              width: 327.0,
+                                              width: 347.0,
                                               height: 56.0,
                                               textStyle: FlutterFlowTheme.of(
                                                       context)
@@ -183,11 +179,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                                     fontSize: 16.0,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'gp600b1r' /* Blood Group */,
-                                              ),
+                                              hintText: 'Blood Group',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -216,9 +208,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            '5wjr7nvz' /* Select State */,
-                                          ),
+                                          'Select State',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -277,11 +267,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                                         .primaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'chlvbawg' /* Select One */,
-                                              ),
+                                              hintText: 'Select One',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -310,9 +296,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'q1tqvleb' /* Select District */,
-                                          ),
+                                          'Select District',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -378,11 +362,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                                         .primaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'gjpv4id2' /* Select One */,
-                                              ),
+                                              hintText: 'Select One',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -411,9 +391,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                           },
                                         ),
                                         Text(
-                                          FFLocalizations.of(context).getText(
-                                            'o9vyzua6' /* Select City */,
-                                          ),
+                                          'Select Taluk',
                                           style: FlutterFlowTheme.of(context)
                                               .labelMedium
                                               .override(
@@ -485,11 +463,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                                         .primaryText,
                                                     letterSpacing: 0.0,
                                                   ),
-                                              hintText:
-                                                  FFLocalizations.of(context)
-                                                      .getText(
-                                                'l9a7quf7' /* Select One */,
-                                              ),
+                                              hintText: 'Select One',
                                               icon: Icon(
                                                 Icons
                                                     .keyboard_arrow_down_rounded,
@@ -572,9 +546,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                 },
                               );
                             },
-                            text: FFLocalizations.of(context).getText(
-                              'a6nx28c1' /* Search donars */,
-                            ),
+                            text: 'Search donars',
                             icon: const Icon(
                               Icons.person_search_outlined,
                               size: 24.0,
@@ -585,7 +557,7 @@ class _SearchDonarsWidgetState extends State<SearchDonarsWidget> {
                                   24.0, 0.0, 24.0, 0.0),
                               iconPadding: const EdgeInsetsDirectional.fromSTEB(
                                   0.0, 0.0, 0.0, 0.0),
-                              color: FlutterFlowTheme.of(context).primary,
+                              color: const Color(0xFFD83C43),
                               textStyle: FlutterFlowTheme.of(context)
                                   .titleSmall
                                   .override(

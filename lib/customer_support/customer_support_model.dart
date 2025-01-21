@@ -1,8 +1,8 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'otppage_widget.dart' show OtppageWidget;
+import 'customer_support_widget.dart' show CustomerSupportWidget;
 import 'package:flutter/material.dart';
 
-class OtppageModel extends FlutterFlowModel<OtppageWidget> {
+class CustomerSupportModel extends FlutterFlowModel<CustomerSupportWidget> {
   @override
   void initState(BuildContext context) {}
 

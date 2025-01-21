@@ -8,10 +8,9 @@ export '/donar_details/table/table_widget.dart' show TableWidget;
 export '/settings/settings/settings_widget.dart' show SettingsWidget;
 export '/home/home/home_widget.dart' show HomeWidget;
 export '/deleteaccount/deleteaccount_widget.dart' show DeleteaccountWidget;
-export '/donation_details/donate_form_copy/donate_form_copy_widget.dart'
-    show DonateFormCopyWidget;
-export '/otplogin/otplogin_widget.dart' show OtploginWidget;
-export '/donation_details/o_t_pverify/o_t_pverify_widget.dart'
-    show OTPverifyWidget;
-export '/userdetails/userdetails_widget.dart' show UserdetailsWidget;
-export '/otppage/otppage_widget.dart' show OtppageWidget;
+export '/sign_up/sign_up_widget.dart' show SignUpWidget;
+export '/login/login_widget.dart' show LoginWidget;
+export '/customer_support/customer_support_widget.dart'
+    show CustomerSupportWidget;
+export '/forgotpassword/forgotpassword_widget.dart' show ForgotpasswordWidget;
+export '/termsof_service/termsof_service_widget.dart' show TermsofServiceWidget;

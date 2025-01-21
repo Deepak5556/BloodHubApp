@@ -19,8 +19,6 @@ void main() async {
 
   await FlutterFlowTheme.initialize();
 
-  await FFLocalizations.initialize();
-
   runApp(const MyApp());
 }
 
@@ -36,7 +34,7 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-  Locale? _locale = FFLocalizations.getStoredLocale();
+  Locale? _locale;
 
   ThemeMode _themeMode = FlutterFlowTheme.themeMode;
 
@@ -59,7 +57,7 @@ class _MyAppState extends State<MyApp> {
       });
     jwtTokenStream.listen((_) {});
     Future.delayed(
-      const Duration(milliseconds: 10),
+      const Duration(milliseconds: 2),
       () => _appStateNotifier.stopShowingSplashImage(),
     );
   }
@@ -73,7 +71,6 @@ class _MyAppState extends State<MyApp> {
 
   void setLocale(String language) {
     safeSetState(() => _locale = createLocale(language));
-    FFLocalizations.storeLocale(language);
   }
 
   void setThemeMode(ThemeMode mode) => safeSetState(() {
@@ -96,9 +93,6 @@ class _MyAppState extends State<MyApp> {
       locale: _locale,
       supportedLocales: const [
         Locale('en'),
-        Locale('ta'),
-        Locale('ml'),
-        Locale('kn'),
       ],
       theme: ThemeData(
         brightness: Brightness.light,
